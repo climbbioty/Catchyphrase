@@ -1,2 +1,2 @@
-# catchyphrase
+# Catchyphrase
 Digital version of catchphrase
