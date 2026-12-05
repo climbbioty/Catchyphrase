@@ -75,3 +75,30 @@ body {
   color: #fff;
   background-color: #0d70bd;
 }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #168de2;
+  color: #fff;
+}
+
+.setup-dialog {
+  width: min(90%, 400px);
+  margin: auto;
+  text-align: center;
+}
+
+.setup-dialog label {
+  display: block;
+  text-align: center;
+}
+
+.setup-dialog select {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
