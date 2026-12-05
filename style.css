@@ -1,4 +1,4 @@
-.setup-dialog {
+.{
   width: min(100%, 400px);
   margin: 40px auto;
   padding: 28px;
@@ -15,17 +15,17 @@
   font-family: Arial, sans-serif;
 }
 
-.setup-dialog h2 {
+.h2 {
   margin: 0 0 8px;
   text-align: center;
 }
 
-.setup-dialog label {
+.label {
   margin-top: 6px;
   font-weight: 600;
 }
 
-.setup-dialog select {
+.select {
   width: 100%;
   padding: 11px 12px;
   color: inherit;
@@ -35,7 +35,7 @@
   font: inherit;
 }
 
-.setup-dialog select:focus {
+.select:focus {
   border-color: #6957d8;
   outline: 3px solid rgba(105, 87, 216, 0.2);
 }
