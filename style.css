@@ -33,6 +33,8 @@ select {
   font: inherit;
   font-weight: 700;
   cursor: pointer;
+  display: block;
+  margin: 12px auto 0;
 }
 
 #start-game:hover {
@@ -42,4 +44,31 @@ select {
 #start-game:focus-visible {
   outline: 3px solid rgba(105, 87, 216, 0.35);
   outline-offset: 3px;
+}
+
+body {
+  background-color: #168de2;
+  color: #fff;
+}
+
+.setup-dialog {
+  background-color: #168de2;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.setup-dialog h2,
+.setup-dialog label {
+  color: #fff;
+}
+
+.setup-dialog select {
+  color: #fff;
+  background-color: #0d70bd;
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.setup-dialog select option {
+  color: #fff;
+  background-color: #0d70bd;
 }
