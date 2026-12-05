@@ -1,14 +1,14 @@
-.h2 {
+h2 {
   margin: 0 0 8px;
   text-align: center;
 }
 
-.label {
+label {
   margin-top: 6px;
   font-weight: 600;
 }
 
-.select {
+select {
   width: 100%;
   padding: 11px 12px;
   color: inherit;
