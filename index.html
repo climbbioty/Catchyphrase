@@ -14,13 +14,16 @@
   <h1>Catchyphrase</h1>
   <h2>Set up your game</h2>
 
+ <div>
   <label for="timer">Timer per round</label>
   <select id="timer" name="timer">
     <option value="60">1 minute</option>
     <option value="90">1 minute 30 seconds</option>
     <option value="120">2 minutes</option>
   </select>
+ </div>
 
+  <div>
       <label for="rounds">Number of rounds</label>
   <select id="rounds" name="rounds">
     <option value="" disabled selected>Select rounds</option>
@@ -35,7 +38,9 @@
     <option value="9">9 rounds</option>
     <option value="10">10 rounds</option>
   </select>
-
+  </div>
+  
+<div>
       <label for="players">Number of players</label>
   <select id="players" name="players">
     <option value="" disabled selected>Select players</option>
@@ -59,6 +64,7 @@
     <option value="19">19 players</option>
     <option value="20">20 players</option>
   </select>
+</div>
 
       <button type="button" id="start-game">Start game</button>
   
