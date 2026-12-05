@@ -49,6 +49,7 @@ select {
 body {
   background-color: #168de2;
   color: #fff;
+  font-family: Arial, sans-serif;
 }
 
 .setup-dialog {
