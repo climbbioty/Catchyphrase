@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catchyphrase</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+  <script type="importmap"></script>
+</head>
+
+<body>
+  <h1>Catchyphrase</h1>
+
+  <dialog id="setup-dialog">
+  <h2>Set up your game</h2>
+
+  <label for="timer">Timer per turn</label>
+  <select id="timer" name="timer">
+    <option value="60">1 minute</option>
+    <option value="90">1 minute 30 seconds</option>
+    <option value="120">2 minutes</option>
+  </select>
+
+      <label for="rounds">Number of rounds</label>
+  <select id="rounds" name="rounds">
+    <option value="" disabled selected>Select rounds</option>
+    <option value="1">1 round</option>
+    <option value="2">2 rounds</option>
+    <option value="3">3 rounds</option>
+    <option value="4">4 rounds</option>
+    <option value="5">5 rounds</option>
+    <option value="6">6 rounds</option>
+    <option value="7">7 rounds</option>
+    <option value="8">8 rounds</option>
+    <option value="9">9 rounds</option>
+    <option value="10">10 rounds</option>
+  </select>
+
+      <label for="players">Number of players</label>
+  <select id="players" name="players">
+    <option value="" disabled selected>Select players</option>
+    <option value="2">2 players</option>
+    <option value="3">3 players</option>
+    <option value="4">4 players</option>
+    <option value="5">5 players</option>
+    <option value="6">6 players</option>
+    <option value="7">7 players</option>
+    <option value="8">8 players</option>
+    <option value="9">9 players</option>
+    <option value="10">10 players</option>
+    <option value="11">11 players</option>
+    <option value="12">12 players</option>
+    <option value="13">13 players</option>
+    <option value="14">14 players</option>
+    <option value="15">15 players</option>
+    <option value="16">16 players</option>
+    <option value="17">17 players</option>
+    <option value="18">18 players</option>
+    <option value="19">19 players</option>
+    <option value="20">20 players</option>
+  </select>
+
+      <button type="button" id="start-game">Start game</button>
+
+  </dialog>
+  
+  </main>
+</body>
+</html>
