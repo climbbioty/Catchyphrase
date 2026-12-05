@@ -16,6 +16,8 @@ select {
   border: 1px solid #ccc;
   border-radius: 8px;
   font: inherit;
+  text-align: center;
+  margin: 0 auto;
 }
 
 .select:focus {
