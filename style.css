@@ -122,25 +122,48 @@ body {
   margin: 40px auto 0;
 }
 
-.game-buttons {
+.game-controls {
   display: flex;
   justify-content: center;
-  gap: 16px;
-  margin-top: 20px;
+  align-items: flex-start;
+  gap: 24px;
+  margin-top: 32px;
 }
 
-.game-buttons button {
-  padding: 14px 24px;
-  background-color: #fff;
-  color: #111;
-  border: 3px solid #000;
-  border-radius: 12px;
+.team {
+  width: 240px;
+  text-align: center;
+}
+
+.team-button,
+.pass-button {
+  width: 100%;
+  min-height: 120px;
+  padding: 16px;
+  box-sizing: border-box;
+  border: 5px solid #000;
+  border-radius: 24px;
+  color: #fff;
   font: inherit;
-  font-size: 1.3rem;
+  font-size: 28px;
   font-weight: bold;
   cursor: pointer;
-  width: 180px;
-  min-height: 64px;
+}
+
+.team-button {
+  background-color: #28a745;
+}
+
+.pass-button {
+  width: 240px;
+  background-color: #dc3545;
+}
+
+.score {
+  margin: 24px 0 0;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
 }
 
 .game-buttons button:hover {
