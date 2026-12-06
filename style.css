@@ -47,8 +47,8 @@ body {
   background-color: #0d70bd;
   border: 0;
   border-radius: 8px;
-  : inherit;
-  -weight: 700;
+  font: inherit;
+  font-weight: 700;
   cursor: pointer;
 }
 
@@ -101,6 +101,25 @@ body {
   font-size: 2rem;
   font-weight: bold;
   text-align: center;
+}
+
+.game-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.game-screen {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.phrase-box {
+  width: min(80%, 1000px);
+  margin: 40px auto 0;
 }
 
 .game-buttons {
