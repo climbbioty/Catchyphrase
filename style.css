@@ -144,3 +144,21 @@ body {
 .game-buttons button:hover {
   background-color: #e8e8e8;
 }
+
+.game-buttons .correct-button {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.game-buttons .correct-button:hover {
+  background-color: #218838;
+}
+
+.game-buttons .pass-button {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.game-buttons .pass-button:hover {
+  background-color: #c82333;
+}
