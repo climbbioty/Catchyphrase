@@ -40,6 +40,8 @@ if (phraseBox) {
 // Start game: choose a phrase, then open game.html
 if (startButton) {
   startButton.addEventListener("click", () => {
+    sessionStorage.removeItem("team1Score");
+    sessionStorage.removeItem("team2Score");
     sessionStorage.setItem("currentPhrase", getRandomPhrase());
     window.location.href = "game.html";
   });
