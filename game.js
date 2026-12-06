@@ -40,3 +40,39 @@ if (correctButton && phraseBox) {
     sessionStorage.setItem("currentPhrase", nextPhrase);
   });
 }
+
+let team1Score = Number(sessionStorage.getItem("team1Score")) || 0;
+let team2Score = Number(sessionStorage.getItem("team2Score")) || 0;
+
+const team1ScoreDisplay = document.getElementById("team1-score");
+const team2ScoreDisplay = document.getElementById("team2-score");
+const team1CorrectButton = document.getElementById("team1-correct");
+const team2CorrectButton = document.getElementById("team2-correct");
+
+function updateScoreDisplays() {
+  if (team1ScoreDisplay) {
+    team1ScoreDisplay.textContent = team1Score;
+  }
+
+  if (team2ScoreDisplay) {
+    team2ScoreDisplay.textContent = team2Score;
+  }
+}
+
+if (team1CorrectButton) {
+  team1CorrectButton.addEventListener("click", () => {
+    team1Score += 1;
+    sessionStorage.setItem("team1Score", team1Score);
+    updateScoreDisplays();
+  });
+}
+
+if (team2CorrectButton) {
+  team2CorrectButton.addEventListener("click", () => {
+    team2Score += 1;
+    sessionStorage.setItem("team2Score", team2Score);
+    updateScoreDisplays();
+  });
+}
+
+updateScoreDisplays();
