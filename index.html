@@ -11,22 +11,20 @@
 </head>
 
 <body>
-  <div>
-  <h1>Catchyphrase</h1>
+<div class="setup-dialog">
+  <h1>Catchphrase</h1>
   <h2>Set up your game</h2>
-  </div>
 
-  <div class="setup-fields">
-    <label for="timer">Timer per round</label>
-    <select id="timer" name="timer">
+  <label for="timer">Timer per round</label>
+  <select id="timer" name="timer">
 <option value="60">1 minute</option>
     <option value="90">1 minute 30 seconds</option>
-    <option value="120">2 minutes</option>    </select>
+    <option value="120">2 minutes</option>  </select>
 
-    <label for="rounds">Number of rounds</label>
-    <select id="rounds" name="rounds">
-<option value="" disabled selected>Select rounds</option>
-    <option value="1">1 round</option>
+  <label for="rounds">Number of rounds</label>
+  <select id="rounds" name="rounds">
+    <option value="" disabled selected>Select rounds</option>
+<option value="1">1 round</option>
     <option value="2">2 rounds</option>
     <option value="3">3 rounds</option>
     <option value="4">4 rounds</option>
@@ -35,11 +33,12 @@
     <option value="7">7 rounds</option>
     <option value="8">8 rounds</option>
     <option value="9">9 rounds</option>
-    <option value="10">10 rounds</option>    </select>
+    <option value="10">10 rounds</option>   
+  </select>
 
-    <label for="players">Number of players</label>
-    <select id="players" name="players">
-   <option value="" disabled selected>Select players</option>
+  <label for="players">Number of players</label>
+  <select id="players" name="players">
+<option value="" disabled selected>Select players</option>
     <option value="2">2 players</option>
     <option value="3">3 players</option>
     <option value="4">4 players</option>
@@ -58,13 +57,11 @@
     <option value="17">17 players</option>
     <option value="18">18 players</option>
     <option value="19">19 players</option>
-    <option value="20">20 players</option>    
-    </select>
+    <option value="20">20 players</option>  
+  </select>
 
-    <button id="start-game" type="button">Start game</button>
-  </div>
+  <button id="start-game" type="button">Start game</button>
 </div>
   
-  </main>
 </body>
 </html>
