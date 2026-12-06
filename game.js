@@ -18,8 +18,6 @@ function getRandomPhrase() {
 const phraseBox = document.getElementById("phrase-box");
 const startButton = document.getElementById("start-game");
 const passButton = document.getElementById("pass-button");
-const team1CorrectButton = document.getElementById("team1-correct");
-const team2CorrectButton = document.getElementById("team2-correct");
 
 function showRandomPhrase() {
   if (!phraseBox) return;
