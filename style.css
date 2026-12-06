@@ -31,6 +31,8 @@ body {
 .setup-dialog select {
   width: 100%;
   box-sizing: border-box;
+  font-size: 20px;
+  padding: 14px 12px;
 }
 
 #start-game {
@@ -41,8 +43,8 @@ body {
   background-color: #0d70bd;
   border: 0;
   border-radius: 8px;
-  font: inherit;
-  font-weight: 700;
+  : inherit;
+  -weight: 700;
   cursor: pointer;
 }
 
