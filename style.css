@@ -165,4 +165,8 @@ body {
   display: none;
 }
 
-
+#round-status{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
