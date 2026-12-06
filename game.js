@@ -13,7 +13,7 @@ const phrases = [
 
 const phraseBox = document.getElementById("phrase-box");
 const startButton = document.getElementById("start-round");
-const passButton = document.getElementById("pass-button");
+const nextButton = document.getElementById("next-button");
 const timerDisplay = document.getElementById("timer-display");
 const roundStatus = document.getElementById("round-status");
 const popup = document.getElementById("round-popup");
@@ -54,7 +54,7 @@ function startRound() {
   timeLeft = secondsPerRound;
   timerDisplay.textContent = `${timeLeft} seconds`;
   startButton.disabled = true;
-  passButton.disabled = false;
+  nextButton.disabled = false;
   showRandomPhrase();
 
   timerId = setInterval(() => {
@@ -70,7 +70,7 @@ function startRound() {
 function endRound() {
   clearInterval(timerId);
   timerId = null;
-  passButton.disabled = true;
+  nextButton.disabled = true;
   timerDisplay.textContent = "Time’s up!";
   popup.hidden = false;
 }
@@ -90,7 +90,7 @@ function finishRound() {
     roundStatus.textContent = "Game over!";
     timerDisplay.textContent = `Final score: ${team1Score}–${team2Score}`;
     startButton.disabled = true;
-    passButton.disabled = true;
+    nextButton.disabled = true;
     return;
   }
 
@@ -100,7 +100,7 @@ function finishRound() {
 }
 
 startButton.addEventListener("click", startRound);
-passButton.addEventListener("click", showRandomPhrase);
+nextButton.addEventListener("click", showRandomPhrase);
 team1Button.addEventListener("click", () => awardPoint(1));
 team2Button.addEventListener("click", () => awardPoint(2));
 noPointButton.addEventListener("click", finishRound);
