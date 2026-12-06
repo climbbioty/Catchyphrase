@@ -18,6 +18,8 @@ function getRandomPhrase() {
 const phraseBox = document.getElementById("phrase-box");
 const startButton = document.getElementById("start-game");
 const correctButton = document.querySelector(".correct-button");
+const passButton = document.getElementById("pass-button");
+
 
 if (phraseBox) {
   phraseBox.textContent =
@@ -38,7 +40,13 @@ if (correctButton && phraseBox) {
     const nextPhrase = getRandomPhrase();
     phraseBox.textContent = nextPhrase;
     sessionStorage.setItem("currentPhrase", nextPhrase);
+      showRandomPhrase();
+
   });
+}
+
+if (passButton) {
+  passButton.addEventListener("click", showRandomPhrase);
 }
 
 let team1Score = Number(sessionStorage.getItem("team1Score")) || 0;
