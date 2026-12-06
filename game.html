@@ -11,21 +11,29 @@
 </head>
 
 <body>
-<div class="game-screen">
-  <div class="phrase-box" id="phrase-box">Your phrase will appear here</div>
+<main class="game-screen">
+  <button id="start-round" type="button">Start round</button>
 
-  <div class="game-controls">
-    <div class="team">
-      <button class="team-button" id="team1-correct">Team 1 point</button>
-      <p class="score">Team 1 score: <span id="team1-score">0</span></p>
-    </div>
+  <div class="phrase-box" id="phrase-box"></div>
 
-    <button class="team-button pass-button" id="pass-button">Pass</button>
+  <button id="pass-button" type="button">Pass</button>
 
-    <div class="team">
-      <button class="team-button" id="team2-correct">Team 2 point</button>
-      <p class="score">Team 2 score: <span id="team2-score">0</span></p>
-    </div>
+  <div class="scores">
+    <p>Team 1 score: <span id="team1-score">0</span></p>
+    <p>Team 2 score: <span id="team2-score">0</span></p>
+  </div>
+
+  <p id="round-status">Round 1</p>
+  <p id="timer-display">Ready?</p>
+</main>
+
+<div class="popup" id="round-popup" hidden>
+  <div class="popup-card">
+    <h2 id="popup-title">Round over!</h2>
+    <p>Which team earned the point?</p>
+    <button id="team1-correct" type="button">Team 1 point</button>
+    <button id="team2-correct" type="button">Team 2 point</button>
+    <button id="no-point" type="button">No point</button>
   </div>
 </div>
   
