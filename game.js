@@ -1,4 +1,4 @@
-const phrases = [
+const phraselist = [
   "Break the ice",
   "Piece of cake",
   "Under the weather",
@@ -12,7 +12,7 @@ const phrases = [
 ];
 
 function getRandomPhrase() {
-  return phrases[Math.floor(Math.random() * phrases.length)];
+  return phraselist[Math.floor(Math.random() * phrasesist.length)];
 }
 
 const phraseBox = document.getElementById("phrase-box");
