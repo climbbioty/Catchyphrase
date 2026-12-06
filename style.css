@@ -59,8 +59,9 @@ body {
 #start-round,
 #next-button {
   background-color: #0d70bd;
-  justify-content: center;
-}
+  display: block;
+  margin-left: auto;
+  margin-right: auto;}
 
 #start-round:hover,
 #next-button:hover {
