@@ -20,7 +20,6 @@ const popup = document.getElementById("round-popup");
 
 const team1Button = document.getElementById("team1-correct");
 const team2Button = document.getElementById("team2-correct");
-const noPointButton = document.getElementById("no-point");
 
 const team1ScoreDisplay = document.getElementById("team1-score");
 const team2ScoreDisplay = document.getElementById("team2-score");
