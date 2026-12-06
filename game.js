@@ -1,4 +1,4 @@
-const phraselist = [
+const phrases = [
   "Break the ice",
   "Piece of cake",
   "Under the weather",
@@ -11,79 +11,100 @@ const phraselist = [
   "Let the cat out of the bag"
 ];
 
-function getRandomPhrase() {
-  return phraselist[Math.floor(Math.random() * phraselist.length)];
-}
-
 const phraseBox = document.getElementById("phrase-box");
-const startButton = document.getElementById("start-game");
+const startButton = document.getElementById("start-round");
 const passButton = document.getElementById("pass-button");
-const team1CorrectButton = document.getElementById("team1-correct");
-const team2CorrectButton = document.getElementById("team2-correct");
+const timerDisplay = document.getElementById("timer-display");
+const roundStatus = document.getElementById("round-status");
+const popup = document.getElementById("round-popup");
 
-function showRandomPhrase() {
-  if (!phraseBox) return;
-
-  const nextPhrase = getRandomPhrase();
-  phraseBox.textContent = nextPhrase;
-  sessionStorage.setItem("currentPhrase", nextPhrase);
-}
-
-// Show the saved phrase or choose one when game.html opens
-if (phraseBox) {
-  phraseBox.textContent =
-    sessionStorage.getItem("currentPhrase") || getRandomPhrase();
-
-  sessionStorage.setItem("currentPhrase", phraseBox.textContent);
-}
-
-// Start game: choose a phrase, then open game.html
-if (startButton) {
-  startButton.addEventListener("click", () => {
-    sessionStorage.removeItem("team1Score");
-    sessionStorage.removeItem("team2Score");
-    sessionStorage.setItem("currentPhrase", getRandomPhrase());
-    window.location.href = "game.html";
-  });
-}
-
-// Each game button displays a new phrase
-[passButton, team1CorrectButton, team2CorrectButton].forEach((button) => {
-  if (button) {
-    button.addEventListener("click", showRandomPhrase);
-  }
-});
-
-let team1Score = Number(sessionStorage.getItem("team1Score")) || 0;
-let team2Score = Number(sessionStorage.getItem("team2Score")) || 0;
+const team1Button = document.getElementById("team1-correct");
+const team2Button = document.getElementById("team2-correct");
+const noPointButton = document.getElementById("no-point");
 
 const team1ScoreDisplay = document.getElementById("team1-score");
 const team2ScoreDisplay = document.getElementById("team2-score");
 
-function updateScoreDisplays() {
-  if (team1ScoreDisplay) {
-    team1ScoreDisplay.textContent = team1Score;
+const secondsPerRound = Number(sessionStorage.getItem("gameTimer")) || 60;
+const totalRounds = Number(sessionStorage.getItem("gameRounds")) || 5;
+
+let currentRound = 1;
+let team1Score = 0;
+let team2Score = 0;
+let timeLeft = secondsPerRound;
+let timerId = null;
+
+function showRandomPhrase() {
+  const phrase = phrases[Math.floor(Math.random() * phrases.length)];
+  phraseBox.textContent = phrase;
+}
+
+function updateScores() {
+  team1ScoreDisplay.textContent = team1Score;
+  team2ScoreDisplay.textContent = team2Score;
+}
+
+function updateRoundStatus() {
+  roundStatus.textContent = `Round ${currentRound} of ${totalRounds}`;
+}
+
+function startRound() {
+  if (timerId !== null || currentRound > totalRounds) return;
+
+  timeLeft = secondsPerRound;
+  timerDisplay.textContent = `${timeLeft} seconds`;
+  startButton.disabled = true;
+  passButton.disabled = false;
+  showRandomPhrase();
+
+  timerId = setInterval(() => {
+    timeLeft -= 1;
+    timerDisplay.textContent = `${timeLeft} seconds`;
+
+    if (timeLeft <= 0) {
+      endRound();
+    }
+  }, 1000);
+}
+
+function endRound() {
+  clearInterval(timerId);
+  timerId = null;
+  passButton.disabled = true;
+  timerDisplay.textContent = "Time’s up!";
+  popup.hidden = false;
+}
+
+function awardPoint(team) {
+  if (team === 1) team1Score += 1;
+  if (team === 2) team2Score += 1;
+  updateScores();
+  finishRound();
+}
+
+function finishRound() {
+  popup.hidden = true;
+  currentRound += 1;
+
+  if (currentRound > totalRounds) {
+    roundStatus.textContent = "Game over!";
+    timerDisplay.textContent = `Final score: ${team1Score}–${team2Score}`;
+    startButton.disabled = true;
+    passButton.disabled = true;
+    return;
   }
 
-  if (team2ScoreDisplay) {
-    team2ScoreDisplay.textContent = team2Score;
-  }
+  updateRoundStatus();
+  timerDisplay.textContent = "Ready?";
+  startButton.disabled = false;
 }
 
-if (team1CorrectButton) {
-  team1CorrectButton.addEventListener("click", () => {
-    team1Score += 1;
-    sessionStorage.setItem("team1Score", team1Score);
-    updateScoreDisplays();
-  });
-}
+startButton.addEventListener("click", startRound);
+passButton.addEventListener("click", showRandomPhrase);
+team1Button.addEventListener("click", () => awardPoint(1));
+team2Button.addEventListener("click", () => awardPoint(2));
+noPointButton.addEventListener("click", finishRound);
 
-if (team2CorrectButton) {
-  team2CorrectButton.addEventListener("click", () => {
-    team2Score += 1;
-    sessionStorage.setItem("team2Score", team2Score);
-    updateScoreDisplays();
-  });
-}
-
-updateScoreDisplays();
+updateScores();
+updateRoundStatus();
+showRandomPhrase();
