@@ -18,6 +18,8 @@ function getRandomPhrase() {
 const phraseBox = document.getElementById("phrase-box");
 const startButton = document.getElementById("start-game");
 const passButton = document.getElementById("pass-button");
+const team1CorrectButton = document.getElementById("team1-correct");
+const team2CorrectButton = document.getElementById("team2-correct");
 
 function showRandomPhrase() {
   if (!phraseBox) return;
@@ -55,8 +57,6 @@ let team2Score = Number(sessionStorage.getItem("team2Score")) || 0;
 
 const team1ScoreDisplay = document.getElementById("team1-score");
 const team2ScoreDisplay = document.getElementById("team2-score");
-const team1CorrectButton = document.getElementById("team1-correct");
-const team2CorrectButton = document.getElementById("team2-correct");
 
 function updateScoreDisplays() {
   if (team1ScoreDisplay) {
