@@ -29,10 +29,11 @@ body {
 }
 
 .setup-dialog select {
-  width: 100%;
-  box-sizing: border-box;
-  font-size: 20px;
-  padding: 14px 12px;
+  width: 80%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 2px solid #000;
+  border-radius: 10px;
 }
 
 #start-game {
