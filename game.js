@@ -12,7 +12,7 @@ const phraselist = [
 ];
 
 function getRandomPhrase() {
-  return phraselist[Math.floor(Math.random() * phrasesist.length)];
+  return phraselist[Math.floor(Math.random() * phraselist.length)];
 }
 
 const phraseBox = document.getElementById("phrase-box");
