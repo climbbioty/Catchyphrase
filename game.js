@@ -17,10 +17,19 @@ function getRandomPhrase() {
 
 const phraseBox = document.getElementById("phrase-box");
 const startButton = document.getElementById("start-game");
-const correctButton = document.querySelector(".correct-button");
 const passButton = document.getElementById("pass-button");
+const team1CorrectButton = document.getElementById("team1-correct");
+const team2CorrectButton = document.getElementById("team2-correct");
 
+function showRandomPhrase() {
+  if (!phraseBox) return;
 
+  const nextPhrase = getRandomPhrase();
+  phraseBox.textContent = nextPhrase;
+  sessionStorage.setItem("currentPhrase", nextPhrase);
+}
+
+// Show the saved phrase or choose one when game.html opens
 if (phraseBox) {
   phraseBox.textContent =
     sessionStorage.getItem("currentPhrase") || getRandomPhrase();
@@ -28,6 +37,7 @@ if (phraseBox) {
   sessionStorage.setItem("currentPhrase", phraseBox.textContent);
 }
 
+// Start game: choose a phrase, then open game.html
 if (startButton) {
   startButton.addEventListener("click", () => {
     sessionStorage.setItem("currentPhrase", getRandomPhrase());
@@ -35,19 +45,12 @@ if (startButton) {
   });
 }
 
-if (correctButton && phraseBox) {
-  correctButton.addEventListener("click", () => {
-    const nextPhrase = getRandomPhrase();
-    phraseBox.textContent = nextPhrase;
-    sessionStorage.setItem("currentPhrase", nextPhrase);
-      showRandomPhrase();
-
-  });
-}
-
-if (passButton) {
-  passButton.addEventListener("click", showRandomPhrase);
-}
+// Each game button displays a new phrase
+[passButton, team1CorrectButton, team2CorrectButton].forEach((button) => {
+  if (button) {
+    button.addEventListener("click", showRandomPhrase);
+  }
+});
 
 let team1Score = Number(sessionStorage.getItem("team1Score")) || 0;
 let team2Score = Number(sessionStorage.getItem("team2Score")) || 0;
