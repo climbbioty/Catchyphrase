@@ -39,26 +39,53 @@ body {
   border-radius: 10px;
 }
 
-#start-game {
-  align-self: center;
-  margin-top: 12px;
+/* Shared style for game buttons */
+#start-round,
+#next-button,
+#team1-correct,
+#team2-correct,
+#no-point {
   padding: 12px 24px;
+  border: 3px solid #000;
+  border-radius: 16px;
   color: #fff;
-  background-color: #0d70bd;
-  border: 0;
-  border-radius: 8px;
   font: inherit;
-  font-weight: 700;
+  font-size: 22px;
+  font-weight: bold;
   cursor: pointer;
 }
 
-#start-game:hover {
+/* Start and next buttons */
+#start-round,
+#next-button {
+  background-color: #0d70bd;
+}
+
+#start-round:hover,
+#next-button:hover {
   background-color: #095a9b;
 }
 
-#start-game:focus-visible {
-  outline: 3px solid rgba(255, 255, 255, 0.5);
-  outline-offset: 3px;
+/* Team point buttons */
+#team1-correct,
+#team2-correct {
+  width: 200px;
+  min-height: 70px;
+  background-color: #28a745;
+}
+
+#team1-correct:hover,
+#team2-correct:hover {
+  background-color: #218838;
+}
+
+/* Popup's no-point button */
+#no-point {
+  background-color: #dc3545;
+}
+
+#no-point:hover {
+  background-color: #c82333;
 }
 
 @media (max-width: 700px) {
@@ -101,98 +128,6 @@ body {
   font-size: 2rem;
   font-weight: bold;
   text-align: center;
-}
-
-.game-buttons {
-  display: flex;
-  justify-content: center;
-  gap: 16px;
-  margin-top: 20px;
-}
-
-.game-screen {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.phrase-box {
-  width: 80%;
-  margin: 40px auto 0;
-}
-
-.game-controls {
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 24px;
-  margin-top: 32px;
-}
-
-.team {
-  width: 240px;
-  text-align: center;
-}
-
-.team-button,
-.pass-button {
-  width: 80%%;
-  min-height: 90px;
-  padding: 12px;
-  box-sizing: border-box;
-  border: 3px solid #000;
-  border-radius: 24px;
-  color: #fff;
-  font: inherit;
-  font-size: 28px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.team-button {
-  background-color: #28a745;
-}
-
-.pass-button {
-  width: 240px;
-  background-color: #dc3545;
-}
-
-.score {
-  margin: 24px 0 0;
-  text-align: center;
-  font-size: 28px;
-  font-weight: bold;
-}
-
-.game-buttons button:hover {
-  background-color: #e8e8e8;
-}
-
-.game-buttons .correct-button {
-  background-color: #28a745;
-  color: #fff;
-}
-
-.game-buttons .correct-button:hover {
-  background-color: #218838;
-}
-
-.game-buttons .pass-button {
-  background-color: #dc3545;
-  color: #fff;
-}
-
-.game-buttons .pass-button:hover {
-  background-color: #c82333;
-}
-
-.game-screen {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 18px;
 }
 
 .popup {
