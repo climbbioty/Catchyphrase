@@ -11,37 +11,26 @@ body {
 
 .setup-dialog {
   width: 33%;
-  margin: auto;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
   text-align: center;
 }
 
 .setup-dialog h1,
-.setup-dialog h2 {
+.setup-dialog h2,
+.setup-dialog label,
+.setup-dialog select,
+.setup-dialog button {
+  display: block;
   margin: 0;
-  text-align: center;
-}
-
-.setup-dialog h2 {
-  margin-bottom: 12px;
-}
-
-.setup-dialog label {
-  font-weight: 600;
 }
 
 .setup-dialog select {
   width: 100%;
-  padding: 11px 12px;
-  color: #fff;
-  background-color: #0d70bd;
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  border-radius: 8px;
-  font: inherit;
-  text-align: center;
-}
-
-.setup-dialog select:focus {
-  outline: 3px solid rgba(255, 255, 255, 0.35);
+  box-sizing: border-box;
 }
 
 #start-game {
