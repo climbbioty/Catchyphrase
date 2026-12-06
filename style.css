@@ -88,7 +88,7 @@ body {
 .phrase-box {
   width: min(80%, 500px);
   min-height: 120px;
-  margin: 40px auto;
+  margin: 12px auto;
   display: grid;
   place-items: center;
   padding: 20px;
