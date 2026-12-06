@@ -11,15 +11,7 @@ body {
 
 .setup-dialog {
   width: 33%;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 12px;
-  box-sizing: border-box;
-  background-color: #168de2;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 16px;
+  margin: auto;
   text-align: center;
 }
 
@@ -78,4 +70,22 @@ body {
   .setup-dialog {
     width: 90%;
   }
+}
+
+.setup-fields {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.setup-fields label {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.setup-fields select {
+  display: block;
+  width: 100%;
 }
