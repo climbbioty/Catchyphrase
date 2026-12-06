@@ -138,10 +138,10 @@ body {
 .team-button,
 .pass-button {
   width: 80%%;
-  min-height: 120px;
+  min-height: 90px;
   padding: 12px;
   box-sizing: border-box;
-  border: 5px solid #000;
+  border: 3px solid #000;
   border-radius: 24px;
   color: #fff;
   font: inherit;
