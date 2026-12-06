@@ -43,8 +43,7 @@ body {
 #start-round,
 #next-button,
 #team1-correct,
-#team2-correct,
-#no-point {
+#team2-correct {
   padding: 12px 24px;
   border: 3px solid #000;
   border-radius: 16px;
@@ -165,3 +164,5 @@ body {
 #timer-display {
   display: none;
 }
+
+
