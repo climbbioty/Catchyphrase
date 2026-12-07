@@ -61,9 +61,11 @@
   document.getElementById("start-game").addEventListener("click", () => {
     const timer = document.getElementById("timer").value;
     const rounds = document.getElementById("rounds").value;
+    const category = document.getElementById("category").value;
 
     sessionStorage.setItem("gameTimer", timer);
     sessionStorage.setItem("gameRounds", rounds);
+    sessionStorage.setItem("gameCategory", category);
 
     window.location.href = "game.html";
   });
