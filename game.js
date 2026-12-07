@@ -103,10 +103,6 @@ nextButton.addEventListener("click", showRandomPhrase);
 team1Button.addEventListener("click", () => awardPoint(1));
 team2Button.addEventListener("click", () => awardPoint(2));
 
-if (startButton) {
-  startButton.addEventListener("click", startRound);
-}
-
 updateScores();
 updateRoundStatus();
 showRandomPhrase();
