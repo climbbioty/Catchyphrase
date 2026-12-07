@@ -156,10 +156,6 @@ const phraseCategories = {
   ]
 };
 
-
-  
-};
-
 function getRandomPhrase(category) {
   const phrases = phraseCategories[category];
   return phrases[Math.floor(Math.random() * phrases.length)];
