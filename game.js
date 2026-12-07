@@ -26,19 +26,6 @@ const phraseCategories = {
     "Pickle jar", "Pudding cup", "Cinnamon roll", "Chocolate chip", "Gummy bears"
   ],
 
-  Household: [
-    "Coffee table", "Dining chair", "Floor lamp", "Desk drawer", "Bookshelf",
-    "Kitchen sink", "Toaster oven", "Paper towel", "Dish soap", "Laundry basket",
-    "Washing machine", "Dryer sheet", "Vacuum cleaner", "Dustpan", "Broom closet",
-    "Garden hose", "Front porch", "Doorbell ring", "Window shade", "Curtain rod",
-    "Bed frame", "Alarm clock", "Pillowcase", "Blanket fort", "Nightstand",
-    "Bathroom mirror", "Toilet paper", "Shower curtain", "Bath towel", "Soap dish",
-    "Refrigerator door", "Freezer burn", "Oven mitt", "Measuring cup", "Rolling pin",
-    "Cutting board", "Kitchen timer", "Can opener", "Bottle cap", "Flashlight",
-    "Toolbox", "Screwdriver", "Picture frame", "Wall clock", "Coat hanger",
-    "Shoe rack", "Trash can", "Recycling bin", "Light switch", "Extension cord"
-  ],
-
   Sports: [
     "Soccer ball", "Basketball hoop", "Baseball bat", "Tennis racket", "Golf club",
     "Hockey puck", "Football helmet", "Volleyball net", "Ping-pong", "Bowling ball",
