@@ -57,7 +57,7 @@ body {
 /* Start and next buttons */
 #start-round,
 #next-button,
-#exit-button {
+#exit-game {
   background-color: #0d70bd;
   display: block;
   margin-left: auto;
