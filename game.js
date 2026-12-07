@@ -64,6 +64,9 @@ function startRound() {
       endRound();
     }
   }, 1000);
+
+  timeLeft = secondsPerRound;
+startTicking();
 }
 
 function endRound() {
@@ -72,6 +75,8 @@ function endRound() {
   nextButton.disabled = true;
   timerDisplay.textContent = "Time’s up!";
   popup.hidden = false;
+    stopTicking();
+
 }
 
 function awardPoint(team) {
@@ -170,4 +175,49 @@ function launchConfetti() {
   }
 
   requestAnimationFrame(animate);
+}
+
+let audioContext;
+let soundTimeout = null;
+
+function playTick() {
+  if (!audioContext) return;
+
+  const oscillator = audioContext.createOscillator();
+  const volume = audioContext.createGain();
+
+  oscillator.type = "sine";
+  oscillator.frequency.value = 700;
+  volume.gain.value = 0.08;
+
+  oscillator.connect(volume);
+  volume.connect(audioContext.destination);
+
+  oscillator.start();
+  oscillator.stop(audioContext.currentTime + 0.08);
+}
+
+function scheduleTick() {
+  const elapsed = secondsPerRound - timeLeft;
+  const fifth = Math.min(
+    4,
+    Math.floor(elapsed / (secondsPerRound / 5))
+  );
+
+  // Each fifth gets faster; the final fifth is fastest.
+  const tickDelays = [1200, 950, 700, 500, 300];
+
+  playTick();
+  soundTimeout = setTimeout(scheduleTick, tickDelays[fifth]);
+}
+
+function startTicking() {
+  audioContext = audioContext || new AudioContext();
+  audioContext.resume();
+  scheduleTick();
+}
+
+function stopTicking() {
+  clearTimeout(soundTimeout);
+  soundTimeout = null;
 }
