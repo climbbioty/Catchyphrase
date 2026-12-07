@@ -56,7 +56,8 @@ body {
 
 /* Start and next buttons */
 #start-round,
-#next-button {
+#next-button,
+#exit-button {
   background-color: #0d70bd;
   display: block;
   margin-left: auto;
@@ -169,8 +170,7 @@ body {
   text-align: center;
 }
 
-#start-game,
-#exit-game {
+#start-game {
   padding: 12px 24px;
   color: #fff;
   background-color: #0d70bd;
