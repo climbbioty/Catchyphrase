@@ -169,7 +169,8 @@ body {
   text-align: center;
 }
 
-#start-game {
+#start-game,
+#exit-game {
   padding: 12px 24px;
   color: #fff;
   background-color: #0d70bd;
