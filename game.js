@@ -24,8 +24,8 @@ const team2Button = document.getElementById("team2-correct");
 const team1ScoreDisplay = document.getElementById("team1-score");
 const team2ScoreDisplay = document.getElementById("team2-score");
 
-const secondsPerRound = Number(sessionStorage.getItem("gameTimer")) || 60;
-const totalRounds = Number(sessionStorage.getItem("gameRounds")) || 5;
+const secondsPerRound = Number(sessionStorage.getItem("gameTimer"));
+const totalRounds = Number(sessionStorage.getItem("gameRounds"));
 
 let currentRound = 1;
 let team1Score = 0;
