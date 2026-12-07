@@ -1,5 +1,4 @@
 const phraseCategories = {
-  const phraseCategories = {
   Animals: [
     "Golden retriever", "House cat", "Polar bear", "Red fox", "Gray wolf",
     "Bald eagle", "Snowy owl", "Sea turtle", "Blue whale", "Killer whale",
