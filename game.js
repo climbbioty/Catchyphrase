@@ -161,10 +161,8 @@ function getRandomPhrase(category) {
   return phrases[Math.floor(Math.random() * phrases.length)];
 }
 
-const categorySelect = document.getElementById("category");
-
 function showRandomPhrase() {
-  const category = categorySelect.value;
+  const category = sessionStorage.getItem("gameCategory");
   phraseBox.textContent = getRandomPhrase(category);
 }
 
