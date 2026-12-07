@@ -190,11 +190,6 @@ let team2Score = 0;
 let timeLeft = secondsPerRound;
 let timerId = null;
 
-function showRandomPhrase() {
-  const phrase = phrases[Math.floor(Math.random() * phrases.length)];
-  phraseBox.textContent = phrase;
-}
-
 function updateScores() {
   team1ScoreDisplay.textContent = team1Score;
   team2ScoreDisplay.textContent = team2Score;
