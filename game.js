@@ -1,15 +1,20 @@
-const phrases = [
-  "Break the ice",
-  "Piece of cake",
-  "Under the weather",
-  "Once in a blue moon",
-  "Hit the nail on the head",
-  "Spill the beans",
-  "A blessing in disguise",
-  "Cost an arm and a leg",
-  "The ball is in your court",
-  "Let the cat out of the bag"
-];
+const phraseCategories = {
+
+
+  
+};
+
+function getRandomPhrase(category) {
+  const phrases = phraseCategories[category];
+  return phrases[Math.floor(Math.random() * phrases.length)];
+}
+
+const categorySelect = document.getElementById("category");
+
+function showRandomPhrase() {
+  const category = categorySelect.value;
+  phraseBox.textContent = getRandomPhrase(category);
+}
 
 const phraseBox = document.getElementById("phrase-box");
 const startButton = document.getElementById("start-round");
