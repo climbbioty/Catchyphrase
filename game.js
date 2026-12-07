@@ -125,7 +125,7 @@ function launchConfetti() {
   document.body.append(canvas);
 
   const context = canvas.getContext("2d");
-  const colors = ["#538d4e", "#b59f3b"];
+  const colors = ["#fff", "#0d70bd"];
 
   const pieces = Array.from({ length: 180 }, () => ({
     x: Math.random() * canvas.width,
