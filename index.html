@@ -10,6 +10,18 @@
   <script type="importmap"></script>
 </head>
 
+<script>
+  document.getElementById("start-game").addEventListener("click", () => {
+    const timer = document.getElementById("timer").value;
+    const rounds = document.getElementById("rounds").value;
+
+    sessionStorage.setItem("gameTimer", timer);
+    sessionStorage.setItem("gameRounds", rounds);
+
+    window.location.href = "game.html";
+  });
+</script>
+  
 <body>
 <div class="setup-dialog">
   <h1>Catchphrase</h1>
@@ -41,7 +53,7 @@
     <option value="2">2 players</option>
   </select>
 
-  <button id="start-game" type="button" onclick="window.location.href='game.html'">Start game</button>
+  <button id="start-game" type="button">Start game</button>
 </div>
   
 </body>
