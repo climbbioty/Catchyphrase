@@ -221,3 +221,13 @@ function stopTicking() {
   clearTimeout(soundTimeout);
   soundTimeout = null;
 }
+
+const exitButton = document.getElementById("exit-game");
+
+if (exitButton) {
+  exitButton.addEventListener("click", () => {
+    clearInterval(timerId);
+    stopTicking();
+    window.location.href = "index.html";
+  });
+}
